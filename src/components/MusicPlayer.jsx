@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Volume2, VolumeX, Play, Pause } from 'lucide-react';
 
-const MUSIC_SRC = '/audio/romantic-piano.mp3';
+const MUSIC_SRC = `${import.meta.env.BASE_URL}audio/romantic-piano.mp3`;
 
 export default function MusicPlayer({ autoStartSignal }) {
   const [isPlaying, setIsPlaying] = useState(false);
